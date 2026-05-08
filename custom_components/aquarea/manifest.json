@@ -1,15 +1,23 @@
 {
   "domain": "aquarea",
   "name": "Aquarea Smart Cloud",
-  "codeowners": ["@cjaliaga"],
+  "codeowners": [
+    "@cjaliaga"
+  ],
   "config_flow": true,
-  "dependencies": ["recorder"],
+  "dependencies": [
+    "recorder"
+  ],
   "documentation": "https://github.com/cjaliaga/home-assistant-aquarea",
   "homekit": {},
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/cjaliaga/home-assistant-aquarea/issues",
-  "loggers": ["aquarea"],
-  "requirements": ["aioaquarea>=1.0.4"],
+  "loggers": [
+    "aquarea"
+  ],
+  "requirements": [
+    "aioaquarea>=1.0.7"
+  ],
   "ssdp": [],
   "version": "1.0.41",
   "zeroconf": []
